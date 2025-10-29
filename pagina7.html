@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GambaPC | Comparador de productos</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilos generales para las tablas */
+        table {
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        /* Estilos para las celdas de encabezado (th) */
+        th {
+            background-color: #ff9064;
+            color: #ffdfdf;
+            font-size: 1.2em;
+            padding: 10px;
+            text-align: center;
+        }
+
+        /*estilo para las celdas*/
+        table td:first-child {
+            text-align: left;
+            width: 30%;
+            background-color: #E9967A;
+            color: #ffdfdf;
+        }
+
+        td {
+            color: #d44309;
+            padding: 10px;
+        }
+
+        /*estilo para las filas de la tabla*/
+        tr {
+            background-color: #f5cdb3;
+            font-size: x-large;
+            text-align: center;
+        }
+
+        .botonestienda {
+            background-color: lightcoral;
+            border: indianred solid 3px;
+            color: black;
+            border-radius: 20%;
+            width: auto;
+            height: auto;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav style="text-align: left;" class="titulo">
+            <a href="index.html"><img src="img/Logo-GambaPC.png" alt="Logo GambaPC" width="100px" class="logo"></a>
+        </nav>
+        <h2>Comparador de productos</h2>
+    </header>
+    <hr>
+    <br>
+    <main class="contenedor">
+        <section>
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="5">Procesadores</th>
+                    </tr>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Número de núcleos</th>
+                        <th>Número de hilos</th>
+                        <th>Frecuencia base</th>
+                        <th>Frecuencia máxima</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>AMD Ryzen 7 5800X 3.8GHz</td>
+                        <td rowspan="2">8</td>
+                        <td>16</td>
+                        <td>3.8GHz</td>
+                        <td>4.7GHz</td>
+                    </tr>
+                    <tr>
+                        <td>AMD Ryzen 7 5800X 3.8GHz</td>
+                        <td>20</td>
+                        <td>3.4GHz</td>
+                        <td>5.6GHz</td>
+                    </tr>
+                </tbody>
+            </table>
+            <br><br>
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="5">Almacenamiento</th>
+                    </tr>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Tipo</th>
+                        <th>Capacidad</th>
+                        <th>Velocidad Lectura</th>
+                        <th>Velocidad Escritura</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>WD Black SN770 1TB SSD NVMe</td>
+                        <td>SSD M.2 NVMe</td>
+                        <td rowspan="2">1TB</td>
+                        <td>5150 MB/s</td>
+                        <td>4900 MB/s</td>
+                    </tr>
+                    <tr>
+                        <td>WD Black SN770 1TB SSD NVMe</td>
+                        <td>HDD SATA 3</td>
+                        <td>80 MB/s</td>
+                        <td>60 MB/s</td>
+                    </tr>
+                </tbody>
+            </table>
+            <br><br>
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="5">Tarjetas Gráficas</th>
+                    </tr>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Capacidad de memoria</th>
+                        <th>Capacidad</th>
+                        <th>Tipo de memoria</th>
+                        <th>Frecuencia del procesador</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ASUS Nvidia GeForce RTX 4060 OC 8GB GDDR6</td>
+                        <td>8 GB</td>
+                        <td rowspan="2">GDDR6</td>
+                        <td>17 Gbit/s</td>
+                        <td>2505 MHz</td>
+                    </tr>
+                    <tr>
+                        <td>Gigabyte AMD Radeon RX 7700 XT OC 12GB GDDR6</td>
+                        <td>12 GB</td>
+                        <td>18 Gbit/s</td>
+                        <td>2850 MHz</td>
+                    </tr>
+                </tbody>
+            </table>
+            <br><br>
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="5">Placas Bases</th>
+                    </tr>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Tipo</th>
+                        <th>Socket</th>
+                        <th>Tipo de memoria</th>
+                        <th>Chipset</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Gigabyte B550M Aorus Elite</td>
+                        <td>Micro ATX</td>
+                        <td>AM4</td>
+                        <td>DDR4</td>
+                        <td>AMD B550</td>
+                    </tr>
+                    <tr>
+                        <td>MSI B760 GAMING PLUS WIFI</td>
+                        <td>ATX</td>
+                        <td>LGA 1700</td>
+                        <td>DDR5</td>
+                        <td>Intel B760</td>
+                    </tr>
+                </tbody>
+            </table>
+            <br><br>
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="5">RAM</th>
+                    </tr>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Tipo</th>
+                        <th>Capacidad</th>
+                        <th>Frecuencia</th>
+                        <th>CAS Latency (CL)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Kingston FURY Beast DDR4 3200 MHz 16GB 2x8GB CL16</td>
+                        <td>DDR4</td>
+                        <td rowspan="2">2x8GB=16GB</td>
+                        <td>3200MHz</td>
+                        <td>16</td>
+                    </tr>
+                    <tr>
+                        <td>Kingston FURY Beast DDR5 5200MHz 16GB 2x8GB CL40</td>
+                        <td>DDR5</td>
+                        <td>5200MHz</td>
+                        <td>40</td>
+                    </tr>
+                </tbody>
+            </table>
+            <br><br>
+            <table>
+                <tr>
+                    <th colspan="5">Fuentes de alimentacion</th>
+                </tr>
+                <tr>
+                    <th>Producto</th>
+                    <th>Tipo</th>
+                    <th>Certificado</th>
+                    <th>Potencia</th>
+                    <th>Conectores</th>
+                </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Gigabyte UD1000GM 1000W 80 Plus Gold Modular</td>
+                        <td rowspan="2">ATX 12V</td>
+                        <td>80 PLUS Gold</td>
+                        <td>1000 W</td>
+                        <td>FULL Modular</td>
+                    </tr>
+                    <tr>
+                        <td>Tempest PSU 750W</td>
+                        <td>X</td>
+                        <td>750 W</td>
+                        <td>
+                            <ul>
+                                <li>24Pins cable</li>
+                                <li>2*PATA</li>
+                                <li>5*SATA</li>
+                                <li>2*P6+2</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <br>
+    <hr>
+    <br>
+    <!-- Pie de página -->
+    <footer>
+        <nav>
+            <!-- Botones de navegación -->
+            <div class="pasa-paginas">
+                <button class="botones">
+                    <a href="presentacion.html">Presentación</a>
+                </button>
+                <button class="botones">
+                    <a href="index.html">Inicio</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina1.html">¿Dónde estamos?</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina2.html">¿Quienes somos?</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina3.html">Preguntas de Componentes del PC</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina4.html">Tienda</a>
+                </button>
+                <!--No va la pagina 5 porque esta dentro de tienda-->
+                <button class="botones">
+                    <a href="pagina6.html">Ofertas</a>
+                </button>
+            </div>
+            <div class="pasa-paginas">
+                <button class="botones">
+                    <a href="pagina8.html">Contacta con nosotros</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina9.html">Montaje PC</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina10.html">Preguntas frecuentes</a>
+                </button>
+            </div>
+            <div class="pasa-paginas">
+                <p><img src="img/Logo-GambaPC.png" alt="Logo GambaPC" width="30px"></p>
+            </div>
+            <div>
+                <a href="https://www.instagram.com/" target="_blank">
+                    <img src="img/instagram-logo.webp" width="50x" height="auto">
+                </a>
+                <a href="https://x.com/home" target="_blank">
+                    <img src="img/X-logo.png" width="50px" height="auto">
+                </a>
+                <a href="https://www.facebook.com/?locale=es_ES" target="_blank">
+                    <img src="img/facebook-logo.png" width="50px" height="auto">
+                </a>
+            </div>
+        </nav>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GambaPC | Formulario de Contacto</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Audio */
+        .audio {
+            text-align: center;
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #CD5C5C;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .audio p {
+            font-size: 1.1em;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .audio audio {
+            width: 100%;
+            max-width: 300px;
+            margin: 0 auto;
+            background-color: #FFA07A;
+            border-radius: 25px;
+            padding: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav style="text-align: left;" class="titulo">
+            <a href="index.html"><img src="img/Logo-GambaPC.png" alt="Logo GambaPC" width="100px" class="logo"></a>
+        </nav>
+        <h2>Formulario de contacto</h2>
+    </header>
+    <main class="contenedor">
+        <section>
+            <!--lo enviamos a procesamientoformphp...-->
+            <form action="procesamiento_formulario.php" method="post">
+
+                <p>Nombre y apellidos:
+                    <input type="text" id="nombre" pattern="[A-Za-z\space]{1,}" required>
+                    <br>
+                    Email:
+                    <input type="email" id="email" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" required>
+                    <br>
+
+                    Teléfono:
+                    <!--para el telefono filtramos numero de 0 a 9 y 9 de longitud-->
+                    <input type="tel" id="telefono" pattern="[0-9]{9}" required>
+
+                    <br>
+                    Provincia:
+                    <select id="provincia" name="provincia" required>
+                        <option value="Almería">Almería</option>
+                        <option value="Cádiz">Cádiz</option>
+                        <option value="Córdoba">Córdoba</option>
+                        <option value="Granada">Granada</option>
+                        <option value="Huelva">Huelva</option>
+                        <option value="Jaén">Jaén</option>
+                        <option value="Málaga" selected>Málaga</option>
+                        <option value="Sevilla">Sevilla</option>
+                    </select>
+                    <br><br>
+
+                    Motivo de contacto:
+                    <textarea name="motivo" id="motivo" maxlength="300" required></textarea>
+                    <br><br>
+
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Borrar datos">
+                    <img src="img/formulario_contacto.png" alt="Formulario de contacto" width="70px"
+                        style="margin-left: 20px;" height="auto">
+                </p>
+            </form>
+
+
+
+            <br>
+            <div class="audio">
+                <p>¿Quieres relajarte? Puedes escuchar el sonido del mar mientras rellenas el formulario!</p>
+                <audio controls>
+                    <source src="audio/sonido_mar.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </section>
+    </main>
+    <br>
+    <hr>
+    <br>
+
+    <!-- Pie de página -->
+    <footer>
+        <nav>
+            <!-- Botones de navegación -->
+            <div class="pasa-paginas">
+                <button class="botones">
+                    <a href="presentacion.html">Presentación</a>
+                </button>
+                <button class="botones">
+                    <a href="index.html">Inicio</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina1.html">¿Dónde estamos?</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina2.html">¿Quienes somos?</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina3.html">Preguntas de Componentes del PC</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina4.html">Tienda</a>
+                </button>
+                <!--No va la pagina 5 porque esta dentro de tienda-->
+                <button class="botones">
+                    <a href="pagina6.html">Ofertas</a>
+                </button>
+            </div>
+            <div class="pasa-paginas">
+                <button class="botones">
+                    <a href="pagina7.html">Compara nuestros productos</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina9.html">Montaje PC</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina10.html">Preguntas frecuentes</a>
+                </button>
+            </div>
+            <div class="pasa-paginas">
+                <p><img src="img/Logo-GambaPC.png" alt="Logo GambaPC" width="30px"></p>
+            </div>
+            <div>
+                <a href="https://www.instagram.com/" target="_blank">
+                    <img src="img/instagram-logo.webp" width="50x" height="auto">
+                </a>
+                <a href="https://x.com/home" target="_blank">
+                    <img src="img/X-logo.png" width="50px" height="auto">
+                </a>
+                <a href="https://www.facebook.com/?locale=es_ES" target="_blank">
+                    <img src="img/facebook-logo.png" width="50px" height="auto">
+                </a>
+            </div>
+        </nav>
+    </footer>
+</body>
+
+</html>

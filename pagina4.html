@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>GambaPC | Tienda Online</title>
+    <style>
+        /* Estilos generales para las tablas */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        /* Estilos para las celdas de encabezado (th) */
+        th {
+            background-color: #ff9064;
+            color: #ffdfdf;
+            font-size: 1.2em;
+            padding: 10px;
+            text-align: center;
+        }
+
+        /*estilo para las celdas*/
+        td {
+            color: #d44309;
+        }
+
+        /*estilo para las filas de la tabla*/
+        tr {
+            background-color: #f5cdb3;
+            font-size: x-large;
+            text-align: center;
+        }
+
+        /* estilo para cuando pasa por encima*/
+        tr:hover {
+            background-color: #fd9f69;
+
+        }
+
+        .botonestienda {
+            background-color: lightcoral;
+            border: indianred solid 3px;
+            color: black;
+            border-radius: 20%;
+            width: auto;
+            height: auto;
+            font-size: 20px;
+        }
+
+        .titulo-tabla {
+            font-size: 40px;
+            color: rgba(201, 38, 38, 0.733);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav style="text-align: left;" class="titulo">
+            <a href="index.html"><img src="img/Logo-GambaPC.png" alt="Logo GambaPC" width="100px" class="logo"></a>
+        </nav>
+        <h2>Tienda Online (Componentes)</h2>
+    </header>
+    <main class="contenedor">
+        <section>
+            <table>
+                <thead>
+                    <tr>
+                        <th class="titulo-tabla" colspan="4">PROCESADORES</th>
+                    </tr>
+                    <tr>
+                        <th>Imagen</th>
+                        <th>Producto</th>
+                        <th>Características</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="img/amd-ryzen-7.webp" alt="AMD Ryzen 7 5800X" width="300"></td>
+                        <td>AMD Ryzen 7 5800X</td>
+                        <td>
+                            <ul style="text-align: left;">
+                                <li>Número de núcleos: 8</li>
+                                <li>Número de hilos: 16</li>
+                                <li>Frecuencia base: 3.8GHz</li>
+                                <li>Frecuencia máxima: 4.7GHz</li>
+                            </ul>
+                        </td>
+                        <td style="font-size: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">190€
+                            <br><br>
+                            <button class="botonestienda">
+                                <a href="">Añadir <br>carrito</a>
+                            </button>
+                        </td>
+
+                    </tr>
+                    <tr>
+                        <td><img src="img/intel-core-i7.webp" alt="Intel Core i7-14700K" width="300"></td>
+                        <td>Intel Core i7-14700K</td>
+                        <td>
+                            <ul style="text-align: left;">
+                                <li>Número de núcleos: 8</li>
+                                <li>Número de hilos: 20</li>
+                                <li>Frecuencia base: 3.4GHz</li>
+                                <li>Frecuencia máxima: 5.6GHz</li>
+                            </ul>
+                        </td>
+                        <td style="font-size: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">399€
+                            <br><br>
+                            <button class="botonestienda">
+                                <a href="">Añadir <br>carrito</a>
+                            </button>
+                        </td>
+
+                    </tr>
+                </tbody>
+            </table>
+            <br><br>
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="4" class="titulo-tabla">ALMACENAMIENTO</th>
+                    </tr>
+                    <tr>
+                        <th>Imagen</th>
+                        <th>Producto</th>
+                        <th>Características</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="img/ssd-1tb-nvm.webp" alt="WD Black SN770 1TB SSD NVMe" width="300"></td>
+                        <td>WD Black SN770 1TB SSD NVMe</td>
+                        <td>
+                            <ul style="text-align: left;">
+                                <li>Tipo: SSD M.2 NVMe</li>
+                                <li>Capacidad: 1TB</li>
+                                <li>Velocidad Lectura: 5150 MB/s</li>
+                                <li>Velocidad Escritura: 4900 MB/s</li>
+                            </ul>
+                        </td>
+                        <td style="font-size: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">70€
+                            <br><br>
+                            <button class="botonestienda">
+                                <a href="">Añadir <br>carrito</a>
+                            </button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/hdd-1tb.webp" alt="Seagate SkyHawk 3.5" 1TB HDD" width="300"></td>
+                        <td>Seagate SkyHawk 3.5" 1TB HDD</td>
+                        <td>
+                            <ul style="text-align: left;">
+                                <li>Tipo: HDD SATA 3</li>
+                                <li>Capacidad: 1TB</li>
+                                <li>Velocidad Lectura: 80 MB/s</li>
+                                <li>Velocidad Escritura: 60 MB/s</li>
+                            </ul>
+                        </td>
+                        <td style="font-size: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">55€
+                            <br><br>
+                            <button class="botonestienda">
+                                <a href="">Añadir <br>carrito</a>
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br><br>
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="4" class="titulo-tabla">TARJETAS GRÁFICAS</th>
+                    </tr>
+                    <tr>
+                        <th>Imagen</th>
+                        <th>Producto</th>
+                        <th>Características</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="img/geforce-rtx-4060.webp" alt="ASUS Nvidia GeForce RTX 4060 OC 8GB GDDR6"
+                                width="300"></td>
+                        <td>ASUS Nvidia GeForce RTX 4060 OC 8GB GDDR6</td>
+                        <td>
+                            <ul style="text-align: left;">
+                                <li>Capacidad de memoria: 8 GB</li>
+                                <li>Tipo de memoria: GDDR6</li>
+                                <li>Velocidad de transferencia de datos: 17 Gbit/s</li>
+                                <li>Frecuencia del procesador: 2505 MHz</li>
+                            </ul>
+                        </td>
+                        <td style="font-size: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">335€
+                            <br><br>
+                            <button class="botonestienda">
+                                <a href="">Añadir <br>carrito</a>
+                            </button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/amd-radeon-rx-7700-xt.webp" alt="Gigabyte AMD Radeon RX 7700 XT OC 12GB GDDR6"
+                                width="300"></td>
+                        <td>Gigabyte AMD Radeon RX 7700 XT OC 12GB GDDR6</td>
+                        <td>
+                            <ul style="text-align: left;">
+                                <li>Capacidad de memoria: 12 GB</li>
+                                <li>Tipo de memoria: GDDR6</li>
+                                <li>Velocidad de transferencia de datos: 18 Gbit/s</li>
+                                <li>Frecuencia del procesador: 2850 MHz</li>
+                            </ul>
+                        </td>
+                        <td style="font-size: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">475€
+                            <br><br>
+                            <button class="botonestienda">
+                                <a href="">Añadir <br>carrito</a>
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br><br>
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="4" class="titulo-tabla">PLACAS BASES</th>
+                    </tr>
+                    <tr>
+                        <th>Imagen</th>
+                        <th>Producto</th>
+                        <th>Características</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="img/gigabyte-b550m.webp" alt="Gigabyte B550M Aorus Elite" width="300"></td>
+                        <td>Gigabyte B550M Aorus Elite</td>
+                        <td>
+                            <ul style="text-align: left;">
+                                <li>Tipo: Micro ATX</li>
+                                <li>Socket: AM4</li>
+                                <li>Tipo de memoria: DDR4</li>
+                                <li>Chipset: AMD B550</li>
+                            </ul>
+                        </td>
+                        <td style="font-size: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">108€
+                            <br><br>
+                            <button class="botonestienda">
+                                <a href="">Añadir <br>carrito</a>
+                            </button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/msi-b760.jpg" alt="MSI B760 GAMING PLUS WIFI" width="300"></td>
+                        <td>MSI B760 GAMING PLUS WIFI</td>
+                        <td>
+                            <ul style="text-align: left;">
+                                <li>Tipo: ATX</li>
+                                <li>Socket: LGA 1700</li>
+                                <li>Tipo de memoria: DDR5</li>
+                                <li>Chipset: Intel B760</li>
+                            </ul>
+                        </td>
+                        <td style="font-size: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">180€
+                            <br><br>
+                            <button class="botonestienda">
+                                <a href="">Añadir <br>carrito</a>
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br><br>
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="4" class="titulo-tabla">RAM</th>
+                    </tr>
+                    <tr>
+                        <th>Imagen</th>
+                        <th>Producto</th>
+                        <th>Características</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="img/ddr4.webp" alt="Kingston FURY Beast DDR4 3200 MHz 16GB 2x8GB CL16"
+                                width="300">
+                        </td>
+                        <td>Kingston FURY Beast DDR4 3200 MHz 16GB 2x8GB CL16</td>
+                        <td>
+                            <ul style="text-align: left;">
+                                <li>Tipo: DDR4</li>
+                                <li>Capacidad: 2x8GB=16GB</li>
+                                <li>Frecuencia: 3200MHz</li>
+                                <li>CAS Latency (CL): 16</li>
+                            </ul>
+                        </td>
+                        <td style="font-size: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">39€
+                            <br><br>
+                            <button class="botonestienda">
+                                <a href="">Añadir <br>carrito</a>
+                            </button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/ddr5.webp" alt="Kingston FURY Beast DDR5 5200MHz 16GB 2x8GB CL40" width="300">
+                        </td>
+                        <td>Kingston FURY Beast DDR5 5200MHz 16GB 2x8GB CL40</td>
+                        <td>
+                            <ul style="text-align: left;">
+                                <li>Tipo: DDR5</li>
+                                <li>Capacidad: 2x8GB=16GB</li>
+                                <li>Frecuencia: 5200MHz</li>
+                                <li>CAS Latency (CL): 40</li>
+                            </ul>
+                        </td>
+                        <td style="font-size: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">65€
+                            <br><br>
+                            <button class="botonestienda">
+                                <a href="">Añadir <br>carrito</a>
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br><br>
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="4" class="titulo-tabla">FUENTES DE ALIMENTACIÓN</th>
+                    </tr>
+                    <tr>
+                        <th>Imagen</th>
+                        <th>Producto</th>
+                        <th>Características</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="img/fuente-de-alimentacion-1000w.webp"
+                                alt="Cooler Master 1300 - 1300W 80 Plus Platinum" width="300"></td>
+                        <td>Gigabyte UD1000GM 1000W 80 Plus Gold Modular</td>
+                        <td>
+                            <ul style="text-align: left;">
+                                <li>Tipo: ATX 12V</li>
+                                <li>Certificado: 80 PLUS Gold</li>
+                                <li>Potencia: 1000 W</li>
+                                <li>Conectores: FULL Modular</li>
+                            </ul>
+                        </td>
+                        <td style="font-size: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">180€
+                            <br><br>
+                            <button class="botonestienda">
+                                <a href="">Añadir <br>carrito</a>
+                            </button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/fuente-de-alimentacion-750w.webp" alt="Tempest PSU 750W" width="300"></td>
+                        <td>Tempest PSU 750W</td>
+                        <td>
+                            <ul style="text-align: left;">
+                                <li>Tipo: ATX 12V</li>
+                                <li>Certificado: Sin certificación</li>
+                                <li>Potencia: 750 W</li>
+                                <li>Conectores:
+                                    <ul type="">
+                                        <li>24Pins cable</li>
+                                        <li>2*PATA</li>
+                                        <li>5*SATA</li>
+                                        <li>2*P6+2</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </td>
+                        <td style="font-size: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">34€
+                            <br><br>
+                            <button class="botonestienda">
+                                <a href="">Añadir <br>carrito</a>
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br>
+            <hr><br>
+            <div class="pasa-paginas">
+                <button class="botones">
+                    <a href="pagina5.html">Siguiente <br> página</a>
+                </button>
+            </div>
+        </section>
+
+
+
+    </main>
+    <!-- Pie de página -->
+    <footer>
+        <nav>
+            <!-- Botones de navegación -->
+            <div class="pasa-paginas">
+                <button class="botones">
+                    <a href="presentacion.html">Presentación</a>
+                </button>
+                <button class="botones">
+                    <a href="index.html">Inicio</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina1.html">¿Dónde estamos?</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina2.html">¿Quienes somos?</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina3.html">Preguntas de Componentes del PC</a>
+                </button>
+                <!--el boton de la pagina 5 porque esta dentro de tienda-->
+                <button class="botones">
+                    <a href="pagina6.html">Ofertas</a>
+                </button>
+            </div>
+            <div class="pasa-paginas">
+                <button class="botones">
+                    <a href="pagina7.html">Compara nuestros productos</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina8.html">Contacta con nosotros</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina9.html">Montaje PC</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina10.html">Preguntas frecuentes</a>
+                </button>
+            </div>
+            <div class="pasa-paginas">
+                <p><img src="img/Logo-GambaPC.png" alt="Logo GambaPC" width="30px"></p>
+            </div>
+            <div>
+                <a href="https://www.instagram.com/" target="_blank">
+                    <img src="img/instagram-logo.webp" width="50x" height="auto">
+                </a>
+                <a href="https://x.com/home" target="_blank">
+                    <img src="img/X-logo.png" width="50px" height="auto">
+                </a>
+                <a href="https://www.facebook.com/?locale=es_ES" target="_blank">
+                    <img src="img/facebook-logo.png" width="50px" height="auto">
+                </a>
+            </div>
+        </nav>
+    </footer>
+
+</body>
+
+</html>

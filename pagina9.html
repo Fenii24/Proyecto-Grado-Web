@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GambaPC | Montaje PC</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        form input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            margin: 10px;
+        }
+
+        .contenedor3 {
+            width: 40%;
+            max-width: 1500px;
+            margin: 10px auto;
+            padding: 30px;
+            background-color: rgb(253, 242, 240);
+            border-radius: 10px;
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav style="text-align: left;" class="titulo">
+            <a href="index.html"><img src="img/Logo-GambaPC.png" alt="Logo GambaPC" width="100px" class="logo"></a>
+        </nav>
+        <h2>Montaje PC</h2>
+    </header>
+    <hr>
+    <nav class="contenedor">
+        <h2
+            style="text-align: center; margin-top: 10px; margin-bottom: 20px; font-size: 30px; color: brown; font-weight: bold; ">
+            Seleccione los componentes para montar su PC:</h2>
+    </nav>
+    <main class="contenedor3">
+
+        <br>
+        <section>
+            <form action="presupuesto.php" method="get">
+
+                <strong>Procesador:</strong><br>
+                <select id="procesador" name="procesador" required>
+                    <option value="" disabled selected>Seleccione un procesador</option>
+                    <option value="AMD Ryzen 7 5800X 3.8GHz">AMD Ryzen 7 5800X 3.8GHz</option>
+                    <option value="Intel Core i7-12700K">Intel Core i7-12700K</option>
+                </select><br><br>
+
+                <strong>Seleccione uno o mas componentes de almacenamiento:</strong>
+                <br>
+
+                WD Black SN770 1TB SSD NVMe
+
+                <input type="checkbox" name="almacenamiento" id="almacenamiento1">
+                <br><br>
+
+                Seagate BarraCuda 1TB HDD
+                <input type="checkbox" name="almacenamiento" id="almacenamiento2">
+                <br><br>
+
+
+
+                <strong>Tarjeta Gráfica:</strong><br>
+                <select id="tarjeta_grafica" name="tarjeta_grafica" required>
+                    <option value="" disabled selected>Seleccione una tarjeta gráfica</option>
+                    <option value="ASUS Nvidia GeForce RTX 4060 OC 8GB GDDR6">ASUS Nvidia GeForce RTX 4060 OC 8GB GDDR6
+                    </option>
+                    <option value="Gigabyte AMD Radeon RX 7700 XT OC 12GB GDDR6">Gigabyte AMD Radeon RX 7700 XT OC 12GB
+                        GDDR6
+                    </option>
+                </select>
+                <br><br>
+
+                <strong>Placa Base:</strong><br>
+                <select id="placa_base" name="placa_base" required>
+                    <option value="" disabled selected>Seleccione una placa base</option>
+                    <option value="Gigabyte B550M Aorus Elite">Gigabyte B550M Aorus Elite</option>
+                    <option value="MSI B760 GAMING PLUS WIFI">MSI B760 GAMING PLUS WIFI</option>
+                </select>
+                <br><br>
+
+                <strong>Memoria RAM:</strong><br>
+                <select id="ram" name="ram" required>
+                    <option value="" disabled selected>Seleccione una RAM</option>
+                    <option value="Kingston FURY Beast DDR4 3200 MHz 16GB">Kingston FURY Beast DDR4 3200 MHz 16GB
+                    </option>
+                    <option value="Kingston FURY Beast DDR5 5200MHz 16GB">Kingston FURY Beast DDR5 5200MHz 16GB</option>
+                </select>
+                <br><br>
+
+                <strong>Fuente de Alimentación:</strong><br>
+                <select id="fuente_alimentacion" name="fuente_alimentacion" required>
+                    <option value="" disabled selected>Seleccione una fuente de alimentación</option>
+                    <option value="Gigabyte UD1000GM 1000W 80 Plus Gold Modular">Gigabyte UD1000GM 1000W 80 Plus Gold
+                        Modular
+                    </option>
+                    <option value="Tempest PSU 750W">Tempest PSU 750W</option>
+                </select>
+                <br><br>
+
+                <strong>Sistema Operativo:</strong><br>
+                <select id="sistema_operativo" name="sistema_operativo" required>
+                    <option value="" disabled selected>Seleccione su sistema operativo</option>
+                    <option value="Windows">Windows</option>
+                    <option value="Linux">Linux</option>
+                    <option value="Mac">Mac</option>
+                </select>
+                <br><br>
+
+                <strong>Personalización de color de la caja:</strong>
+                <br>
+                <input type="text" placeholder="Ej: negra, roja, blanca...">
+
+                <br><br>
+
+                <strong>Rango de precio que desea (en euros):</strong><br>
+                <input type="number" id="rango_precio" name="rango_precio" min="0" required>
+                <br><br>
+
+
+                <h2
+                    style="text-align: left; margin-top: 10px; margin-bottom: 20px; font-size: 20px; color: brown; font-weight: bold;">
+                    Información de Contacto:</h2>
+                <strong>Nombre completo:</strong>
+                <br>
+                <input type="text" id="nombre" name="nombre" required>
+                <br><br>
+
+                <strong>Teléfono:</strong>
+                <br>
+                <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}"
+                    title="Introduce u Fn número de teléfono válido (9 dígitos)" required><br><br>
+
+                <strong>Correo electrónico:</strong><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <input type="submit" value="Solicitar Presupuesto">
+                <input type="reset" value="Borrar datos">
+
+
+            </form>
+        </section>
+    </main>
+    <br>
+    <hr><br>
+
+
+    <!-- Pie de página -->
+    <footer>
+        <nav>
+            <!-- Botones de navegación -->
+            <div class="pasa-paginas">
+                <button class="botones">
+                    <a href="presentacion.html">Presentación</a>
+                </button>
+                <button class="botones">
+                    <a href="index.html">Inicio</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina1.html">¿Dónde estamos?</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina2.html">¿Quienes somos?</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina3.html">Preguntas de Componentes del PC</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina4.html">Tienda</a>
+                </button>
+                <!--No va la pagina 5 porque esta dentro de tienda-->
+                <button class="botones">
+                    <a href="pagina6.html">Ofertas</a>
+                </button>
+            </div>
+            <div class="pasa-paginas">
+                <button class="botones">
+                    <a href="pagina7.html">Compara nuestros productos</a>
+                </button>
+                <button class="botones">
+                    <a href="pagina8.html">Contacta con nosotros</a>
+                </button>
+
+                <button class="botones">
+                    <a href="pagina10.html">Preguntas frecuentes</a>
+                </button>
+            </div>
+            <div class="pasa-paginas">
+                <p><img src="img/Logo-GambaPC.png" alt="Logo GambaPC" width="30px"></p>
+            </div>
+            <div>
+                <a href="https://www.instagram.com/" target="_blank">
+                    <img src="img/instagram-logo.webp" width="50x" height="auto">
+                </a>
+                <a href="https://x.com/home" target="_blank">
+                    <img src="img/X-logo.png" width="50px" height="auto">
+                </a>
+                <a href="https://www.facebook.com/?locale=es_ES" target="_blank">
+                    <img src="img/facebook-logo.png" width="50px" height="auto">
+                </a>
+            </div>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
